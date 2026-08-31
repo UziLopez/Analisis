@@ -50,12 +50,12 @@ El análisis fue desarrollado en **Python 3** usando **Google Colab** y las sigu
 
 ## Estructura del Notebook
 
-1. **Descripción e Historia del Proyecto:** Introducción y contexto personal.
+1. **Descripción del Proyecto:** Introducción y contexto personal.
 2. **Importación de Módulos y Datos:** Carga del archivo desde Google Drive y configuración de librerías.
 3. **Limpieza e Inspección:** Exploración inicial (`info()`, `describe()`), eliminación de duplicados y traducción de datos.
 4. **DataFrame Final:** Organización de subconjuntos de datos (por país, condición de salud mental, etc.).
 5. **Análisis Exploratorio de Datos (EDA):** Generación de gráficas de barras, distribuciones e insumos analíticos.
-6. **Modelado (Próximamente / En curso):** Agrupamiento (Clustering) y clasificación del riesgo de trastornos del sueño.
+6. **Machine Learning:** Agrupamiento (Clustering) y clasificación del riesgo de trastornos del sueño.
 
 ---
 
