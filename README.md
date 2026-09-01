@@ -64,4 +64,4 @@ El análisis fue desarrollado en **Python** usando **Google Colab** con las sigu
 
 1. Clona este repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
+   git clone [https://github.com/UziLopez/Analisis_de_sueno.git](https://github.com/UziLopez/Analisis_de_sueno.git)
