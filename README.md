@@ -32,15 +32,15 @@ Para garantizar la calidad del análisis, se llevaron a cabo los siguientes paso
 
 - **Tratamiento de Duplicados e Nulos:** Se identificaron registros duplicados basándose en `person_id`, conservando la información más reciente de cada individuo y eliminando datos incoherentes.
 - **Traducción y Normalización:** Se realizó la traducción integral del dataset (nombres de columnas y categorías dentro de las variables texto) del inglés al español para facilitar la interpretación del análisis local.
-- **Normalización de Cifras (EVITANDO SESGOS):** Dado que algunas ocupaciones tenían más registros que otras, se calculó la frecuencia relativa (porcentaje) para comparar equitativamente la salud mental por ocupación:
+- **Normalización de Cifras (EVITANDO SESGOS):** Debido al desbalance en el número de datos entre las distintas variables del dataset, se calcularon frecuencias relativas (porcentajes) en lugar de recuentos absolutos. Esto permite realizar comparaciones equitativas e imparciales al analizar diferentes subgrupos (como ocupación, rangos de edad o niveles de estrés), evitando sesgos por la cantidad total de registros en cada categoría:
 
-$$\text{Porcentaje} = \left( \frac{\text{Ocupación con Condición Specifica}}{\text{Total de la Ocupación}} \right) \times 100$$
+$$\text{Porcentaje} = \left( \frac{\text{Registros del Subgrupo de Interés}}{\text{Total de Registros de la Categoría}} \right) \times 100$$
 
 ---
 
 ## Tecnologías y Librerías Utilizadas
 
-El análisis fue desarrollado en **Python 3** usando **Google Colab** y las siguientes librerías:
+El análisis fue desarrollado en **Python** usando **Google Colab** con las siguientes librerías:
 
 - **Manipulación de Datos:** `pandas`, `numpy`
 - **Visualización:** `matplotlib`, `seaborn`, `plotly.express`, `plotly.graph_objects`
@@ -52,10 +52,11 @@ El análisis fue desarrollado en **Python 3** usando **Google Colab** y las sigu
 
 1. **Descripción del Proyecto:** Introducción y contexto personal.
 2. **Importación de Módulos y Datos:** Carga del archivo desde Google Drive y configuración de librerías.
-3. **Limpieza e Inspección:** Exploración inicial (`info()`, `describe()`), eliminación de duplicados y traducción de datos.
+3. **Limpieza e Inspección:** Exploración inicial, eliminación de duplicados y traducción de datos.
 4. **DataFrame Final:** Organización de subconjuntos de datos (por país, condición de salud mental, etc.).
 5. **Análisis Exploratorio de Datos (EDA):** Generación de gráficas de barras, distribuciones e insumos analíticos.
 6. **Machine Learning:** Agrupamiento (Clustering) y clasificación del riesgo de trastornos del sueño.
+7. **Bibliografía**: Documentación técnica y fuente del dataset.
 
 ---
 
